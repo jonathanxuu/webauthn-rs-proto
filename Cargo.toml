@@ -1,10 +1,10 @@
 [package]
-name = "webauthn-rs-proto"
+name = "webauthn-rs-proto-icp"
 version = "0.4.8"
 authors = ["jonathan <jonathanxx997@gmail.com>"]
 edition = "2021"
 description = "Webauthn Specification Bindings"
-repository = "https://github.com/jonathanxuu/webauthn-rs-proto.git"
+repository = "https://github.com/jonathanxuu/webauthn-rs-proto-icp.git"
 readme = "README.md"
 keywords = ["webauthn", "authentication", "icp"]
 categories = ["authentication", "web-programming"]
